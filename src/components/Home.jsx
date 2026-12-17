@@ -1,0 +1,36 @@
+import React from 'react'
+import './home.css'
+function Home() {
+  return (
+    <>
+    <div id="maindiv">
+        <img src="./src/assets/shopping image.avif" alt="" id='shopimg'/>
+        <div id="textdiv">
+        <h1 id="shophead">Shop Smart,<br></br>Live Better!</h1>
+        <p id="ptext">Discover the best products <br></br> at unbeatable prices.</p>
+        <button id="shopbtn">Shop Now →</button>
+        </div>
+    </div>
+    <div>
+      <h1 id="oc"><u>Our Categories</u></h1>
+    <div id="tcards">
+    
+      <div className='carddiv'>
+        <img src="./src/assets/electronics.jpg" alt="" className='proimg'/>
+        <h2>Electonics</h2>
+      </div>
+      <div className='carddiv'>
+        <img src="./src/assets/accessories.jpg" alt="" className='proimg'/>
+        <h2>Accessories</h2>
+      </div>
+      <div className='carddiv'>
+        <img src="./src/assets/fashion.jpg" alt="" className='proimg'/>
+        <h2>Fashion</h2>
+      </div>
+    </div>
+    </div>
+    </>
+  )
+}
+
+export default Home

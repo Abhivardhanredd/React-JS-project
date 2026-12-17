@@ -1,0 +1,28 @@
+.cata{
+    color: rgb(234, 68, 46);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+   
+}
+.cata:hover{
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+    background-color: rgb(239, 239, 239);
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+#catul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    list-style: none;
+    
+    
+}
+#prodiv{
+    margin-top: 20px;
+    background-color: rgb(19, 30, 30);
+    height: 60px;
+    align-content: center;
+}

@@ -1,0 +1,80 @@
+#cartdiv{
+    height: 550px;
+    width: 450px;
+    border: 2px solid;
+    justify-items: center ;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+}
+#cartdiv:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 0px 0px 15px 10px rgb(230, 213, 213) ;
+}
+#cartimg{
+    margin: 0px;
+    height: 250px;
+    width: 100%;
+    border-radius: 30px 30px 0px 0px;
+}
+#orgdiv{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+#btnrem{
+    font-size: 30px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+}
+#btnrem:hover{
+    background-color: black;
+    color: white;
+}
+
+
+
+.cart-total {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px gray;
+    display: inline-flex;
+    justify-content: space-evenly;
+}
+
+.cart-total h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.checkout-btn {
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.checkout-btn:hover {
+    background-color: darkgreen;
+    transform: scale(1.05);
+}
+
+.checkout-btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+    transform: none;
+}
