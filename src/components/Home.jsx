@@ -1,10 +1,15 @@
 import React from 'react'
+import shoppingImage from '../assets/shopping image.jpg';
+import electronics from '../assets/electronics.jpg';
+import accessories from '../assets/accessories.jpg'
+import fashion from '../assets/fashion.jpg'
+
 import './home.css'
 function Home() {
   return (
     <>
     <div id="maindiv">
-        <img src="./src/assets/shopping image.jpg" alt="" id='shopimg'/>
+        <img src={shoppingImage} alt="Shopping" id="shopimg" />
         <div id="textdiv">
         <h1 id="shophead">Shop Smart,<br></br>Live Better!</h1>
         <p id="ptext">Discover the best products <br></br> at unbeatable prices.</p>
@@ -16,15 +21,15 @@ function Home() {
     <div id="tcards">
     
       <div className='carddiv'>
-        <img src="./src/assets/electronics.jpg" alt="" className='proimg'/>
+        <img src={electronics} alt="" className='proimg'/>
         <h2>Electonics</h2>
       </div>
       <div className='carddiv'>
-        <img src="./src/assets/accessories.jpg" alt="" className='proimg'/>
+        <img src={accessories} alt="" className='proimg'/>
         <h2>Accessories</h2>
       </div>
       <div className='carddiv'>
-        <img src="./src/assets/fashion.jpg" alt="" className='proimg'/>
+        <img src={fashion} alt="" className='proimg'/>
         <h2>Fashion</h2>
       </div>
     </div>
