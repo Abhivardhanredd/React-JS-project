@@ -4,7 +4,7 @@ function Home() {
   return (
     <>
     <div id="maindiv">
-        <img src="./src/assets/shopping image.avif" alt="" id='shopimg'/>
+        <img src="./src/assets/shopping image.jpg" alt="" id='shopimg'/>
         <div id="textdiv">
         <h1 id="shophead">Shop Smart,<br></br>Live Better!</h1>
         <p id="ptext">Discover the best products <br></br> at unbeatable prices.</p>
